@@ -3,11 +3,11 @@ package Hotel.Management.System;
 
 import java.sql.*;
 
-public class con {
+public class conn {
     Connection connection;
     Statement statement;
 
-    public con(){
+    public conn(){
         try{
         connection = DriverManager.getConnection("jdbc:mysql://localhost:3306/hotelMS","root","@Ritugour123");
         statement = connection.createStatement();

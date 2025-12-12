@@ -94,7 +94,7 @@ public class Room extends JFrame implements ActionListener{
         this.setVisible(true);
 
         try{
-            con c = new con();
+            conn c = new conn();
             String q = "Select * from room ORDER BY roomnumber ASC";
             ResultSet resultset = c.statement.executeQuery(q);
             table.setModel(DbUtils.resultSetToTableModel(resultset));
@@ -109,7 +109,7 @@ public class Room extends JFrame implements ActionListener{
             this.setVisible(false);
         }else{
             try{
-                con c = new con();
+                conn c = new conn();
                 String ans = (String)box1.getSelectedItem();
                 String fin;
                 switch(ans){

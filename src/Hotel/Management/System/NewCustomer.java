@@ -117,7 +117,7 @@ public class NewCustomer extends JFrame {
 
         JComboBox five = new JComboBox(new Integer[]{});
         try{
-            con c = new con();
+            conn c = new conn();
             ResultSet resultset = c.statement.executeQuery("select * from room");
             while(resultset.next()){
                 int v=resultset.getInt("roomnumber");
@@ -170,7 +170,7 @@ public class NewCustomer extends JFrame {
             @Override
             public void actionPerformed(ActionEvent e) {
                 try{
-                    con c = new con();
+                    conn c = new conn();
                     String a = (String)one.getSelectedItem();
                     String b = two.getText();
                     String cc = three.getText();

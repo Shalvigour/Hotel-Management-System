@@ -116,7 +116,7 @@ public class AddRoom extends JFrame{
         add.addActionListener(new ActionListener(){
             public void actionPerformed(ActionEvent e){
                 try{
-                    con c = new con();
+                    conn c = new conn();
                     int room = Integer.parseInt(one.getText());
                     String available = (String)two.getSelectedItem();
                     String bed = (String) five.getSelectedItem();

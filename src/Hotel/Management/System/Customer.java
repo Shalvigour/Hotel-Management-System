@@ -37,7 +37,7 @@ public class Customer extends JFrame{
         table.setBounds(5,80,710,260);
         table.setBackground(new Color(231,209,255));
         try{
-            con c = new con();
+            conn c = new conn();
             String q = "select * from customer order by Room_Number asc";
             ResultSet resultset = c.statement.executeQuery(q);
             table.setModel(DbUtils.resultSetToTableModel(resultset));

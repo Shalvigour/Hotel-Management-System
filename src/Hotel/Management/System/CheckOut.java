@@ -66,7 +66,7 @@ public class CheckOut extends JFrame implements ActionListener{
         one.setForeground(Color.white);
         panel2.add(one);
         try{
-            con c = new con();
+            conn c = new conn();
             ResultSet resultset = c.statement.executeQuery("select * from customer");
             while(resultset.next()){
                 one.addItem(resultset.getString("ID_Number"));
@@ -182,7 +182,7 @@ public class CheckOut extends JFrame implements ActionListener{
 
     public void actionPerformed(ActionEvent e) {
         try{
-            con c = new con();
+            conn c = new conn();
             if(e.getSource()==check){
                 String s = (String)one.getSelectedItem();
                 ResultSet resultset = c.statement.executeQuery("select * from customer where ID_Number = "+s);

@@ -169,7 +169,7 @@ public class AddEmployee extends JFrame{
         add.addActionListener(new ActionListener(){
             public void  actionPerformed(ActionEvent e){
                 try{
-                    con c = new con();
+                    conn c = new conn();
                     String n = one.getText();
                     int a = Integer.parseInt(two.getText());
                     String g = male.isSelected()?"male":"female";
