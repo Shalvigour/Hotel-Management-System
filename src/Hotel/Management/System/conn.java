@@ -9,7 +9,7 @@ public class conn {
 
     public conn(){
         try{
-        connection = DriverManager.getConnection("jdbc:mysql://localhost:3306/hotelMS","root","@Ritugour123");
+        connection = DriverManager.getConnection("jdbc:mysql://localhost:3306/hotelMS","root","YOUR_PASSWORD_HERE");
         statement = connection.createStatement();
         }catch(Exception e){
             e.printStackTrace();
