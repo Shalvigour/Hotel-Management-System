@@ -134,17 +134,7 @@ git clone https://github.com/Shalvigour/Hotel-Management-System.git
 cd Hotel-Management-System
 ```
 
-**2. Add the `icons/` folder**
-
-The icons folder is not included in the repo. Place your `icons/` folder inside `src/` so the path becomes:
-```
-src/icon/splash.gif
-src/icon/login2.png
-src/icon/Dashboard.gif
-... etc.
-```
-
-**3. Configure database credentials**
+**2. Configure database credentials**
 
 Create a file named `db.properties` in the `src/` folder:
 ```
@@ -155,12 +145,12 @@ DB_PASSWORD=your_mysql_password
 
 Then update `conn.java` to read from this file (see note below).
 
-**4. Add JAR dependencies in IntelliJ**
+**3. Add JAR dependencies in IntelliJ**
 - `File` → `Project Structure` → `Libraries` → `+`
 - Add `mysql-connector-java-8.0.28.jar`
 - Add `rs2xml.jar` (for DbUtils)
 
-**5. Run the project**
+**4. Run the project**
 - Open IntelliJ IDEA → `Open` → select project folder
 - Run `Splash.java` as the entry point
 
